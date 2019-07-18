@@ -30,7 +30,7 @@ void loop() {
 delay(250);
 
 //Read and return the current read value
-Serial.println(analogRead(A7));
+Serial.println(analogRead(A0));
 }
 ~~~~
 
