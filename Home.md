@@ -7,6 +7,11 @@ More features, like physical button control, will add a little bit to the cost b
 
 ## Project Info
 
+### Features
+ [LED Light](https://github.com/mrcory/Roller-Shade-Controller/wiki/LEDs) (12v Strip or FastLED)
+
+ Blynk Remote Control
+
 ### Hardware
  Motion is driven by a 28BYJ-48 with a ULN2003.
 
