@@ -17,3 +17,7 @@ Edit the following in config.h
 `#define LED_TYPE` - Your flavor of LED
 
 `#define COLOR_ORDER` - Your LED's color order
+
+## 12v LED Strip
+
+When using a PWM controlled LED strip a pulldown resistor can be connect from "D" to "-" on J2.
