@@ -1,1 +1,2 @@
 ![Custom PCB](https://github.com/mrcory/Roller-Shade-Controller/blob/master/Extra_Resources/Part%20Images/IMG_20190808_134944.jpg)
+Due to a design issue, Rev.0 is retired. The 12v input doesn't have a connection to the motor nor the ULN2003. Also, the ground trace is too small and runs through 2 vias. Image is just for historical reference.
