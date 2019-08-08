@@ -1,1 +1,1 @@
-sdasdasdasd
+![Custom PCB](https://github.com/mrcory/Roller-Shade-Controller/blob/master/Extra_Resources/Part%20Images/IMG_20190808_134944.jpg)
