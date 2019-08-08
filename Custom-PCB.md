@@ -53,7 +53,7 @@ J6    : 12v LED Strip
 
 5v Buck : 5v Buck Regulator (Feeds D1 and J2) 
  
-**ONLY USE ONE JUMPER AT A TIME!**
+**ONLY USE ONE JUMPER AT A TIME, OR YOUR D1 WILL DIE!!**  
 J5v : Jumper for 5v Operation  
 J12v : Jumper for 12v Operation
 
