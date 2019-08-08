@@ -20,4 +20,4 @@ Edit the following in config.h
 
 ## 12v LED Strip
 
-When using a PWM controlled LED strip a pulldown resistor can be connect from "D" to "-" on J2.
+When using a PWM controlled LED strip on my PCB, a pulldown resistor can be connect from "D" to "-" on J2.
