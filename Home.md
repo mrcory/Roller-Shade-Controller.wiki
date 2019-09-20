@@ -13,7 +13,8 @@ More features, like physical button control, will add a little bit to the cost b
  Blynk Remote Control
 
 ### Hardware
- Motion is driven by a 28BYJ-48 with a ULN2003.
+ A motor.
+ Motion can be driven by a 28BYJ-48 with a ULN2003, or a NEMA 17 pancake with a proper driver.
 
  Currently controlled by a Lolin NodeMCU v3, but it will be replaced by a Wemos D1 Mini
 
