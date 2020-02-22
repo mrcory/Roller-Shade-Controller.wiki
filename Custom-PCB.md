@@ -29,40 +29,45 @@ J6    : 12v LED Strip
 
 # Rev.3 (Mini Stepper Variant)
 
+### Gerber files are available for reference [here](https://github.com/mrcory/Roller-Shade-Controller/blob/master/Extra_Resources/Hardware/PCB_Rev.3-Mini-Stepper_(REFERENCE-ONLY).zip).
+
 ## Components
 
-F1 : 2A (12v)
-F2 : 1A (From 5v regulator)
+F1 : 2A (12v)  
+F2 : 1A (From 5v regulator)  
 
-C1 : Ceramic Capacitor
+C1 : Ceramic Capacitor  
 
-R1-R3 : Button Resistors
-R4 : Pulldown, Button (10K)
-R5 : LED, Current Limiting (Connects to D4)
-R6 : PWM Pulldown (10K)
-R7 : Brake Pulldown (10k)
+R1-R3 : Button Resistors  
+R4 : Pulldown, Button (10K)  
+R5 : LED, Current Limiting (Connects to D4)  
+R6 : PWM Pulldown (10K)  
+R7 : Brake Pulldown (10k)  
+  
+J1 : Motor Connection  
+J2 : WS2812 Connection (Only use if using 12v or or high capcacity 5v supply)  
+J3 : 8p Female Header (D1 connection)  
+J4 : 6p Femail Header (D1 connection)  
+J5 : 12v In  
+J6 : 12v LED Strip  
+J7 : NEMA Stepper  
 
-J1 : Motor Connection
-J2 : WS2812 Connection (Only use if using 12v or or high capcacity 5v supply)
-J3 : 8p Female Header (D1 connection)
-J4 : 6p Femail Header (D1 connection)
-J5 : 12v In
-J6 : 12v LED Strip
-J7 : NEMA Stepper
-
-Q1 : N-Channel MOSFET
+Q1 : N-Channel MOSFET  
 
 
-Setup: 
+### Setup: 
+
+***
+
 
 ### WARNING: The correct jumper position MUST be set BEFORE CONNECTING POWER!!!
 Damage will occur if 12v is applied with the jumper in the 5v position.
 
 
 5v :
-DO NOT install the 5v buck regulator.
+DO NOT install the 5v buck regulator.  
 Set jumper to 5v position.
 
-12V :
+12V :  
 Install the 5v buck regulator.
 Set jumper to the 12v position.
