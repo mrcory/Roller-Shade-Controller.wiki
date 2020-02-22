@@ -27,12 +27,12 @@ J6    : 12v LED Strip
 5v Select : Open Isolates Motor Driver 12v from D1 5v  
           : Closed Powers From D1 5v (USB)
 
-# Rev.3
+# Rev.3 (Mini Stepper Variant)
 
 ## Components
 
 F1 : 2A (12v)
-F2 : 1A (to 5v regulator)
+F2 : 1A (From 5v regulator)
 
 C1 : Ceramic Capacitor
 
@@ -51,15 +51,12 @@ J6 : 12v LED Strip
 J7 : NEMA Stepper
 
 Q1 : N-Channel MOSFET
-Q2 : N-Channel MOSFET
-
 
 
 Setup: 
 
-WARNING: The correct jumper position MUST be set BEFORE CONNECTING POWER!!!
+### WARNING: The correct jumper position MUST be set BEFORE CONNECTING POWER!!!
 Damage will occur if 12v is applied with the jumper in the 5v position.
-
 
 
 5v :
