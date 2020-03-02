@@ -29,7 +29,7 @@ J6    : 12v LED Strip
 
 # Rev.3 (Mini Stepper Variant)
 
-### Gerber files are available for reference [here](https://github.com/mrcory/Roller-Shade-Controller/blob/master/Extra_Resources/Hardware/PCB_Rev.3-Mini-Stepper_(REFERENCE-ONLY).zip).
+### Gerber files are available for reference [here](https://github.com/mrcory/Roller-Shade-Controller/tree/master/Extra_Resources/PCB Files).
 
 ## Components
 
